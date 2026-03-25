@@ -1,11 +1,6 @@
 # Publishing And Fetching
 
-This bootstrap folder can live inside a larger workspace, or it can be moved into its own git repo.
-
-The main use case for a standalone repo is simple distribution:
-- clone once and run locally
-- or fetch the installer script with `wget`
-- or fetch specific files as needed
+This repo is meant to be easy to fetch and run in a new project folder.
 
 The target project folder does not need to be a git repo.
 
@@ -24,10 +19,8 @@ codex-workspace-bootstrap/
 
 ## One-Line Download Pattern
 
-Replace `<owner>` and `<repo>` with your GitHub values:
-
 ```bash
-wget -O init-codex-workspace.sh https://raw.githubusercontent.com/<owner>/<repo>/main/init-codex-workspace.sh && chmod +x init-codex-workspace.sh
+wget -O init-codex-workspace.sh https://raw.githubusercontent.com/Nitrousbob/codexInit3000/main/init-codex-workspace.sh && chmod +x init-codex-workspace.sh
 ```
 
 Then run it:
@@ -47,7 +40,7 @@ If you want to generate files into some other folder:
 This version downloads the script, marks it executable, runs it for the current folder, and then deletes the installer:
 
 ```bash
-wget -O /tmp/init-codex-workspace.sh https://raw.githubusercontent.com/<owner>/<repo>/main/init-codex-workspace.sh && chmod +x /tmp/init-codex-workspace.sh && /tmp/init-codex-workspace.sh . && rm /tmp/init-codex-workspace.sh
+wget -O /tmp/init-codex-workspace.sh https://raw.githubusercontent.com/Nitrousbob/codexInit3000/main/init-codex-workspace.sh && chmod +x /tmp/init-codex-workspace.sh && /tmp/init-codex-workspace.sh . && rm /tmp/init-codex-workspace.sh
 ```
 
 Use that only if you are comfortable running a remote script after inspecting the source.

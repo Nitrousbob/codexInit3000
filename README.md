@@ -1,13 +1,11 @@
 # Codex Workspace Bootstrap
 
-This folder holds a reusable bootstrap for setting up new project folders for Codex.
+Small bootstrap repo for setting up a new project folder for Codex.
 
-It is designed so you can:
-- keep the bootstrap in its own repo if you want
-- fetch the script or template files with `wget`
-- generate workspace-local `STARTUP.md`, `AGENTS.md`, `CODEX.md`, and `session-summary.md`
-- use it even when the target project folder is not a git repo
-- publish it as a small standalone utility repo
+Why it helps:
+- gives each project a clean startup routine
+- keeps workspace rules in a few markdown files
+- makes it easy to reuse the same setup in any folder
 
 ## Main Script
 
@@ -30,9 +28,9 @@ Use `--force` to overwrite existing bootstrap files:
 This folder is structured so it can be moved into its own repo directly.
 
 See:
-- [`AGENTS.md`](/home/bearf/a-CSharpPG/codex-workspace-bootstrap/AGENTS.md)
-- [`VERSION`](/home/bearf/a-CSharpPG/codex-workspace-bootstrap/VERSION)
-- [`PUBLISHING.md`](/home/bearf/a-CSharpPG/codex-workspace-bootstrap/PUBLISHING.md)
+- `AGENTS.md`
+- `VERSION`
+- `PUBLISHING.md`
 
 ## Suggested Hosting Pattern
 
@@ -47,10 +45,10 @@ The target project folder does not need to be a git repo just to use these files
 
 ## `wget` Pattern
 
-If this folder lives in a GitHub repo, the standard raw-file pattern is:
+Download the script into a new folder:
 
 ```bash
-wget -O init-codex-workspace.sh https://raw.githubusercontent.com/<owner>/<repo>/main/init-codex-workspace.sh && chmod +x init-codex-workspace.sh
+wget -O init-codex-workspace.sh https://raw.githubusercontent.com/Nitrousbob/codexInit3000/main/init-codex-workspace.sh && chmod +x init-codex-workspace.sh
 ```
 
 Then run:
